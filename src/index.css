@@ -1,0 +1,107 @@
+/* Design tokens — Bloomberg terminal aesthetic. No gradients, no shadows, no rounded > 2px. */
+
+:root {
+  --bg: #ffffff;
+  --bg-alt: #fafafa;
+  --surface: #ffffff;
+  --surface-alt: #f5f5f5;
+
+  --text-1: #111111;
+  --text-2: #555555;
+  --text-3: #888888;
+  --text-disabled: #b0b0b0;
+
+  --border-subtle: #ececec;
+  --border: #d8d8d8;
+  --border-strong: #bcbcbc;
+
+  --accent: #1e40af;
+  --accent-soft: #e8edf9;
+  --critical: #b91c1c;
+  --critical-soft: #fbeaea;
+  --warn: #92400e;
+  --warn-soft: #fbeedc;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas,
+    monospace;
+
+  --fz-xs: 11px;
+  --fz-sm: 12px;
+  --fz-base: 13px;
+  --fz-md: 14px;
+  --fz-lg: 16px;
+  --fz-xl: 20px;
+  --fz-2xl: 26px;
+
+  --lh-tight: 1.25;
+  --lh-base: 1.45;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-7: 32px;
+
+  font-feature-settings: "tnum" 1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text-1);
+  font-family: var(--font-sans);
+  font-size: var(--fz-base);
+  line-height: var(--lh-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code,
+.mono,
+.mono * {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+a:hover {
+  border-bottom-color: var(--accent);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+button:hover {
+  border-color: var(--border-strong);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+  margin: var(--sp-4) 0;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
